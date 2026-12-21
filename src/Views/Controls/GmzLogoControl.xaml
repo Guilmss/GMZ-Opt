@@ -1,0 +1,78 @@
+<UserControl x:Class="GMZOpt.Views.Controls.GmzLogoControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             UseLayoutRounding="True"
+             SnapsToDevicePixels="True">
+    <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+        <!-- Emblema Vetorial GMZ com Cortes Diagonais -->
+        <Border Width="42"
+                Height="42"
+                CornerRadius="10"
+                Background="#11101C"
+                BorderBrush="#37245C"
+                BorderThickness="1"
+                Margin="0,0,12,0">
+            <Canvas Width="40" Height="40">
+                <!-- Fragmento Superior-Esquerdo com Corte Diagonal -->
+                <Path Fill="{StaticResource ElectricPurpleGradientBrush}"
+                      Data="M 8,7 L 29,7 L 25,13 L 13,13 L 13,22 L 7,28 L 7,8 Z" />
+
+                <!-- Lâmina Diagonal Central (Corte Cyber) -->
+                <Path Fill="#06B6D4"
+                      Opacity="0.95"
+                      Data="M 29,9 L 33,9 L 11,31 L 7,31 Z" />
+
+                <!-- Fragmento Inferior-Direito com Corte Diagonal -->
+                <Path Fill="#A855F7"
+                      Data="M 33,13 L 33,32 L 13,33 L 17,27 L 27,27 L 27,19 Z" />
+            </Canvas>
+        </Border>
+
+        <!-- Tipografia Vetorial GMZ OPT com Corte Diagonal -->
+        <StackPanel VerticalAlignment="Center">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <Grid>
+                    <!-- Camada Superior do Corte Diagonal -->
+                    <TextBlock Text="GMZ"
+                               FontFamily="Segoe UI"
+                               FontSize="20"
+                               FontWeight="Black"
+                               Foreground="#FFFFFF">
+                        <TextBlock.Clip>
+                            <PathGeometry Figures="M 0,0 L 65,0 L 65,12 L 0,18 Z" />
+                        </TextBlock.Clip>
+                    </TextBlock>
+
+                    <!-- Camada Inferior Deslocada sutilmente pelo Corte Diagonal -->
+                    <TextBlock Text="GMZ"
+                               FontFamily="Segoe UI"
+                               FontSize="20"
+                               FontWeight="Black"
+                               Foreground="#D7B8FA"
+                               Margin="0.8,0.4,0,0">
+                        <TextBlock.Clip>
+                            <PathGeometry Figures="M 0,19.4 L 65,13.4 L 65,30 L 0,30 Z" />
+                        </TextBlock.Clip>
+                    </TextBlock>
+                </Grid>
+
+                <Border Background="{StaticResource ElectricPurpleGradientBrush}"
+                        CornerRadius="5"
+                        Padding="6,1.5"
+                        Margin="6,1,0,0"
+                        VerticalAlignment="Center">
+                    <TextBlock Text="OPT"
+                               FontSize="10.5"
+                               FontWeight="Bold"
+                               Foreground="#FFFFFF" />
+                </Border>
+            </StackPanel>
+
+            <TextBlock Text="USER-MODE ENGINE • WIN 10/11"
+                       FontSize="9"
+                       FontWeight="SemiBold"
+                       Foreground="{StaticResource TextMutedBrush}"
+                       Margin="0,1,0,0" />
+        </StackPanel>
+    </StackPanel>
+</UserControl>
