@@ -6,6 +6,11 @@ Otimizador desktop portátil em **C# (.NET 8 + WPF)** para Windows 10/11 (`win-x
 
 ---
 
+<img width="1212" height="796" alt="image" src="https://github.com/user-attachments/assets/b5e9ea49-2748-4869-8c51-ee184cbb9dfe" />
+
+
+---
+
 ## Estrutura do Projeto (`src/`)
 
 - `Views/` — Dashboard Bento-Grid V3 com hardware vetorizado animado, modais e conversores WPF.
