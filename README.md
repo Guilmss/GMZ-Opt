@@ -1,4 +1,4 @@
-# GMZ Opt V3 — Windows 10/11 Desktop Optimizer (.NET 8 + WPF)
+# GMZ Opt V1 — Windows 10/11 Desktop Optimizer (.NET 8 + WPF)
 
 Otimizador desktop portátil em **C# (.NET 8 + WPF)** para Windows 10/11 (`win-x64`), construído com arquitetura **100% User-Mode (Anti-Cheat Safe)**, **Zero Telemetria (LGPD)** e **Reversibilidade Integral**.
 
